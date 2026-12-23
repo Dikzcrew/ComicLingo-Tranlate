@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pilih paket ComicLingo: Guest Plan gratis atau Comic PRO untuk fitur lengkap terjemahan dan typesetting komik.">
+  <title>Harga — ComicLingo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="ComicLingo beranda">
+        <span class="brand-mark" aria-hidden="true">CL</span>
+        <span>ComicLingo</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-main" id="main-nav" aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html#fitur">Fitur</a></li>
+          <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+          <li><a href="guides.html" data-nav="guides.html">Panduan</a></li>
+          <li><a href="docs.html" data-nav="docs.html">Dokumentasi</a></li>
+          <li><a href="pricing.html" data-nav="pricing.html">Harga</a></li>
+          <li><a href="cara-penggunaan.html" data-nav="cara-penggunaan.html">Cara Penggunaan</a></li>
+          <li><a href="index.html#ulasan">Ulasan</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="nav-login" href="login.html" data-nav="login.html">Masuk</a>
+          <a class="btn btn-primary btn-small" href="login.html">Coba Gratis</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="pricing-hero">
+      <div class="container">
+        <span class="section-label">Harga</span>
+        <h1 class="section-title">Tingkatkan Alur Kerja Anda</h1>
+        <p class="section-lead">Mulai gratis dengan Guest Plan, atau buka fitur lengkap Comic PRO untuk alur kerja scanlation yang lebih cepat.</p>
+
+        <div class="pricing-grid">
+          <!-- Guest Plan -->
+          <article class="plan-card">
+            <p class="plan-label">Guest Plan</p>
+            <h2 class="plan-name">Guest Plan</h2>
+            <p class="plan-price">Free</p>
+            <p class="plan-price-note">Cocok untuk mencoba alur kerja dasar ComicLingo.</p>
+            <hr class="plan-divider">
+            <ul class="plan-features">
+              <li>
+                <span class="feature-off" aria-hidden="true">✕</span>
+                <span>Full Feature Access</span>
+              </li>
+              <li>
+                <span class="feature-on" aria-hidden="true">✓</span>
+                <span>Free Updates to New Versions</span>
+              </li>
+            </ul>
+            <a class="btn btn-secondary" href="login.html">Try Now</a>
+          </article>
+
+          <!-- Comic PRO -->
+          <article class="plan-card featured">
+            <div class="plan-meta">
+              <span class="plan-id">01.2</span>
+              <span class="badge-device">2 Devices</span>
+            </div>
+            <p class="plan-label">Comic PRO</p>
+            <h2 class="plan-name">Comic PRO</h2>
+            <p class="plan-price"><span id="pro-price">Rp 20.000 / 3 Months</span></p>
+            <p class="plan-price-note">Pilih paket yang sesuai dengan ritme proyek Anda.</p>
+
+            <div class="plan-options" aria-label="Pilihan paket Comic PRO">
+              <button type="button" class="plan-option" data-harga="Rp 8.000" data-periode="/ 30 Days" aria-pressed="false">
+                <span class="plan-option-main">
+                  <span class="plan-option-name">Starter Plan</span>
+                  <span class="plan-option-period">30 Days</span>
+                </span>
+                <span class="plan-option-price">Rp 8.000</span>
+              </button>
+
+              <button type="button" class="plan-option active" data-harga="Rp 20.000" data-periode="/ 3 Months" aria-pressed="true">
+                <span class="plan-option-main">
+                  <span class="plan-option-name">Extended Plan</span>
+                  <span class="plan-option-period">3 Months</span>
+                </span>
+                <span class="plan-option-price">Rp 20.000</span>
+              </button>
+
+              <button type="button" class="plan-option" data-harga="Rp 125.000" data-periode="/ Lifetime" aria-pressed="false">
+                <span class="plan-option-main">
+                  <span class="plan-option-name">One Time Payment</span>
+                  <span class="plan-option-period">Lifetime <span class="badge-best">Best Value</span></span>
+                </span>
+                <span class="plan-option-price">Rp 125.000</span>
+              </button>
+            </div>
+
+            <hr class="plan-divider">
+            <ul class="plan-features">
+              <li>
+                <span class="feature-on" aria-hidden="true">✓</span>
+                <span>Full Feature Access</span>
+              </li>
+              <li>
+                <span class="feature-on" aria-hidden="true">✓</span>
+                <span>Free Updates to New Versions</span>
+              </li>
+            </ul>
+            <p class="plan-note">Akses fitur penuh hingga 2 perangkat. Lisensi dapat dipindahkan ke perangkat lain kapan saja.</p>
+            <a class="btn btn-primary" href="#" data-placeholder="buy">Buy Now</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="section-label">Perbandingan Fitur</span>
+        <h2 class="section-title">Bandingkan Guest Plan dan Pro Plans</h2>
+        <p class="section-lead">Lihat fitur mana yang tersedia di Guest Plan dan fitur yang terbuka saat Anda memakai Comic PRO.</p>
+
+        <div class="table-wrap matrix-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Fitur Editor</th>
+                <th>Guest Plan</th>
+                <th>Pro Plans</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Speech Bubble Detection</td>
+                <td class="check-yes">Enabled</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+              <tr>
+                <td>Dual / Single Viewport Editor</td>
+                <td class="check-yes">Enabled</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+              <tr>
+                <td>Custom Font Presets &amp; Typography Styling</td>
+                <td class="check-yes">Enabled</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+              <tr>
+                <td>Full App Configuration</td>
+                <td class="check-yes">Enabled</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+              <tr>
+                <td>Page Management</td>
+                <td class="check-no">-</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+              <tr>
+                <td>Multi Page Batch Translation</td>
+                <td class="check-no">-</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+              <tr>
+                <td>Healing Tool</td>
+                <td class="check-no">-</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+              <tr>
+                <td>Image &amp; Stickers Overlay</td>
+                <td class="check-no">-</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+              <tr>
+                <td>Comic Project Package (.clingo)</td>
+                <td class="check-no">-</td>
+                <td class="check-yes">Enabled</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="matrix-note">Pro Plans mencakup Starter Plan, Extended Plan, dan One Time Payment.</p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div>
+          <span class="section-label">Mulai Sekarang</span>
+          <h2 class="section-title">Siap merapikan alur kerja chapter Anda?</h2>
+          <p>Siap mulai? Coba Guest Plan gratis atau buka fitur lengkap dengan Comic PRO.</p>
+        </div>
+        <div class="hero-actions" style="margin-bottom:0;">
+          <a class="btn btn-secondary" href="login.html">Try Now</a>
+          <a class="btn btn-primary" href="#" data-placeholder="buy">Buy Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ComicLingo beranda">
+            <span class="brand-mark" aria-hidden="true">CL</span>
+            <span>ComicLingo</span>
+          </a>
+          <p>Editor berbasis browser untuk menerjemahkan, membersihkan, dan typeset komik dengan alur kerja yang rapi.</p>
+        </div>
+        <nav aria-label="Navigasi footer">
+          <ul class="footer-links">
+            <li><a href="index.html#fitur">Fitur</a></li>
+            <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+            <li><a href="guides.html">Panduan</a></li>
+            <li><a href="docs.html">Dokumentasi</a></li>
+            <li><a href="pricing.html">Harga</a></li>
+            <li><a href="cara-penggunaan.html">Cara Penggunaan</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="#" data-placeholder="contact">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright &copy; 2026 ComicLingo. Hak cipta dilindungi.</span>
+        <span>Dibuat untuk tim penerjemah komik.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

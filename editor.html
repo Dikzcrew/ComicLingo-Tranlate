@@ -1,0 +1,219 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Editor ComicLingo untuk menerjemahkan dan typeset komik.">
+  <title>Editor - ComicLingo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="editor">
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="ComicLingo beranda">
+        <span class="brand-mark" aria-hidden="true">CL</span>
+        <span>ComicLingo</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-main" id="main-nav" aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html#fitur">Fitur</a></li>
+          <li><a href="pricing.html" data-nav="pricing.html">Harga</a></li>
+          <li><a href="guides.html" data-nav="guides.html">Panduan</a></li>
+          <li><a href="docs.html" data-nav="docs.html">Dokumentasi</a></li>
+          <li><a href="workspace.html" data-nav="workspace.html">Workspace</a></li>
+          <li><a href="cara-penggunaan.html" data-nav="cara-penggunaan.html">Cara Penggunaan</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-ghost btn-small" id="logout-btn">Logout</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="editor-main">
+    <section class="editor-header">
+      <div class="container editor-header-inner">
+        <div>
+          <span class="section-label">Editor</span>
+          <h1 class="editor-title">One Piece - Chapter 1101</h1>
+          <p class="muted editor-subtitle">Mode simulasi. Gunakan toolbar untuk melihat alur kerja penerjemahan dan typeset.</p>
+        </div>
+        <div class="editor-header-actions">
+          <a class="btn btn-secondary btn-small" href="workspace.html">Kembali ke Workspace</a>
+          <a class="btn btn-ghost btn-small" href="cara-penggunaan.html">Cara Penggunaan</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor-workspace">
+      <div class="container">
+        <div class="editor-status" aria-label="Status editor">
+          <span class="editor-status-item"><strong>Halaman:</strong> <span id="editor-page-indicator">Hal. 04 / 08</span></span>
+          <span class="editor-status-item"><strong>Balon terdeteksi:</strong> <span id="editor-bubble-count">6 balon terdeteksi</span></span>
+          <span class="editor-status-item"><strong>Status:</strong> <span id="editor-export-status">Siap diekspor</span></span>
+        </div>
+
+        <div class="editor-layout">
+          <aside class="editor-sidebar" aria-label="Daftar halaman">
+            <div class="editor-sidebar-head">
+              <h2 class="editor-sidebar-title">Halaman</h2>
+              <p class="editor-sidebar-meta">8 halaman</p>
+            </div>
+            <ul class="page-list" id="page-list">
+              <li><button type="button" class="page-item" data-page-num="01"><span class="page-thumb">01</span><span class="page-label">Halaman 01</span></button></li>
+              <li><button type="button" class="page-item" data-page-num="02"><span class="page-thumb">02</span><span class="page-label">Halaman 02</span></button></li>
+              <li><button type="button" class="page-item" data-page-num="03"><span class="page-thumb">03</span><span class="page-label">Halaman 03</span></button></li>
+              <li><button type="button" class="page-item active" data-page-num="04"><span class="page-thumb">04</span><span class="page-label">Halaman 04</span></button></li>
+              <li><button type="button" class="page-item" data-page-num="05"><span class="page-thumb">05</span><span class="page-label">Halaman 05</span></button></li>
+              <li><button type="button" class="page-item" data-page-num="06"><span class="page-thumb">06</span><span class="page-label">Halaman 06</span></button></li>
+              <li><button type="button" class="page-item" data-page-num="07"><span class="page-thumb">07</span><span class="page-label">Halaman 07</span></button></li>
+              <li><button type="button" class="page-item" data-page-num="08"><span class="page-thumb">08</span><span class="page-label">Halaman 08</span></button></li>
+            </ul>
+          </aside>
+
+          <div class="editor-canvas-wrap">
+            <div class="editor-toolbar" aria-label="Toolbar editor">
+              <button type="button" class="tool-btn" data-editor-action="import" data-toast="Impor chapter (simulasi).">Impor</button>
+              <button type="button" class="tool-btn" data-editor-action="bubblescan" data-toast="BubbleScan dijalankan (simulasi).">BubbleScan</button>
+              <button type="button" class="tool-btn" data-editor-action="translate" data-toast="Terjemahan via API cloud (simulasi).">Terjemahkan</button>
+              <button type="button" class="tool-btn" data-editor-action="clean" data-toast="Inpainting dijalankan (simulasi).">Bersihkan</button>
+              <button type="button" class="tool-btn" data-editor-action="typeset" data-toast="Typeset diterapkan (simulasi).">Typeset</button>
+              <button type="button" class="tool-btn" data-editor-action="qa" data-toast="Studio QA dibuka (simulasi).">QA Studio</button>
+              <button type="button" class="tool-btn tool-btn-primary" data-editor-action="export" data-toast="Ekspor chapter (simulasi).">Ekspor</button>
+            </div>
+
+            <div class="editor-canvas" aria-label="Kanvas halaman komik">
+              <div class="canvas-stage" id="canvas-stage">
+                <div class="canvas-page-mock">
+                  <div class="canvas-panel-block cp1"></div>
+                  <div class="canvas-panel-block cp2"></div>
+                  <div class="canvas-panel-block cp3"></div>
+                  <div class="canvas-panel-block cp4"></div>
+                  <div class="canvas-bubble cb1"><span>Aku tidak akan<br>menyerah!</span></div>
+                  <div class="canvas-bubble cb2 selected"><span>Jadi ini...<br>kekuatanmu?</span></div>
+                  <div class="canvas-bubble cb3"><span>Bertahanlah!</span></div>
+                  <div class="canvas-sfx">DUG!</div>
+                  <div class="canvas-page-label">Halaman <span id="canvas-page-num">04</span></div>
+                </div>
+              </div>
+            </div>
+            <p class="editor-canvas-note">Pratinjau kanvas (simulasi). Gunakan panel di kanan untuk melihat pengaturan properti, lapisan, penyembuh, dan stiker.</p>
+          </div>
+
+          <aside class="editor-panel" aria-label="Panel properti">
+            <div class="panel-tabs" role="tablist" aria-label="Tab panel editor">
+              <button type="button" class="panel-tab active" role="tab" aria-selected="true" aria-controls="panel-properti" id="tab-properti" data-panel-tab="properti">Properti</button>
+              <button type="button" class="panel-tab" role="tab" aria-selected="false" aria-controls="panel-lapisan" id="tab-lapisan" data-panel-tab="lapisan">Lapisan</button>
+              <button type="button" class="panel-tab" role="tab" aria-selected="false" aria-controls="panel-penyembuh" id="tab-penyembuh" data-panel-tab="penyembuh">Penyembuh</button>
+              <button type="button" class="panel-tab" role="tab" aria-selected="false" aria-controls="panel-stiker" id="tab-stiker" data-panel-tab="stiker">Stiker</button>
+            </div>
+
+            <div class="panel-tab-content active" role="tabpanel" id="panel-properti" aria-labelledby="tab-properti" data-panel-content="properti">
+              <div class="panel-section">
+                <p class="panel-section-title">Tipografi</p>
+                <label class="panel-label" for="font-preset">Preset font</label>
+                <select class="panel-select" id="font-preset">
+                  <option>CC Wild Words</option>
+                  <option>Anime Ace</option>
+                  <option>Komika</option>
+                </select>
+                <label class="panel-label" for="font-size">Ukuran</label>
+                <input class="panel-input-text" id="font-size" type="text" value="18 px" readonly>
+                <label class="panel-label" for="font-outline">Outline</label>
+                <input class="panel-input-text" id="font-outline" type="text" value="2 px" readonly>
+                <label class="panel-label" for="font-shadow">Bayangan</label>
+                <input class="panel-input-text" id="font-shadow" type="text" value="0 px" readonly>
+              </div>
+              <div class="panel-section">
+                <p class="panel-section-title">Balon</p>
+                <label class="panel-label" for="bubble-fill">Isi balon</label>
+                <input class="panel-input-text" id="bubble-fill" type="text" value="Putih solid" readonly>
+                <p class="panel-hint">Pilih balon di kanvas untuk mengubah properti teks dan bentuk.</p>
+              </div>
+            </div>
+
+            <div class="panel-tab-content" role="tabpanel" id="panel-lapisan" aria-labelledby="tab-lapisan" data-panel-content="lapisan" hidden>
+              <div class="panel-section">
+                <p class="panel-section-title">Daftar Lapisan</p>
+                <ul class="layer-list">
+                  <li class="layer-item"><span class="layer-dot"></span><span class="layer-name">Balon 1</span><span class="layer-vis">Tampil</span></li>
+                  <li class="layer-item active"><span class="layer-dot"></span><span class="layer-name">Balon 2</span><span class="layer-vis">Tampil</span></li>
+                  <li class="layer-item"><span class="layer-dot"></span><span class="layer-name">Teks terjemahan</span><span class="layer-vis">Tampil</span></li>
+                  <li class="layer-item"><span class="layer-dot"></span><span class="layer-name">Inpainting</span><span class="layer-vis">Tampil</span></li>
+                </ul>
+                <p class="panel-hint">Lapisan aktif: Balon 2. (Simulasi)</p>
+              </div>
+            </div>
+
+            <div class="panel-tab-content" role="tabpanel" id="panel-penyembuh" aria-labelledby="tab-penyembuh" data-panel-content="penyembuh" hidden>
+              <div class="panel-section">
+                <p class="panel-section-title">Alat Penyembuh</p>
+                <label class="panel-label" for="brush-size">Ukuran kuas</label>
+                <input class="panel-input-text" id="brush-size" type="text" value="24 px" readonly>
+                <div class="panel-actions-col">
+                  <button type="button" class="btn btn-secondary btn-small panel-action-btn" data-editor-action="brush" data-toast="Kuas penyembuh dipilih (simulasi).">Kuas</button>
+                  <button type="button" class="btn btn-secondary btn-small panel-action-btn" data-editor-action="eraser-mask" data-toast="Penghapus mask dipilih (simulasi).">Penghapus Mask</button>
+                  <button type="button" class="btn btn-secondary btn-small panel-action-btn" data-editor-action="spot-heal" data-toast="Spot Healing dipilih (simulasi).">Spot Healing</button>
+                  <button type="button" class="btn btn-primary btn-small panel-action-btn" data-editor-action="apply-inpaint" data-toast="Inpainting diterapkan (simulasi).">Terapkan Inpainting</button>
+                </div>
+                <p class="panel-hint">Gunakan alat ini untuk membersihkan teks asli pada area balon.</p>
+              </div>
+            </div>
+
+            <div class="panel-tab-content" role="tabpanel" id="panel-stiker" aria-labelledby="tab-stiker" data-panel-content="stiker" hidden>
+              <div class="panel-section">
+                <p class="panel-section-title">Stiker &amp; Aset</p>
+                <p class="panel-hint" style="margin-top:0;">Tambahkan gambar atau stiker pendukung ke halaman.</p>
+                <div class="sticker-grid">
+                  <div class="sticker-slot">SFX</div>
+                  <div class="sticker-slot">Logo</div>
+                  <div class="sticker-slot">Catatan</div>
+                  <div class="sticker-slot">+</div>
+                </div>
+                <div class="panel-actions-col" style="margin-top:1rem;">
+                  <button type="button" class="btn btn-secondary btn-small panel-action-btn" data-editor-action="add-sticker" data-toast="Tambah gambar/stiker (simulasi).">Tambah Gambar/Stiker</button>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ComicLingo beranda">
+            <span class="brand-mark" aria-hidden="true">CL</span>
+            <span>ComicLingo</span>
+          </a>
+          <p>Editor berbasis browser untuk menerjemahkan, membersihkan, dan typeset komik dengan alur kerja yang rapi.</p>
+        </div>
+        <nav aria-label="Navigasi footer">
+          <ul class="footer-links">
+            <li><a href="index.html#fitur">Fitur</a></li>
+            <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+            <li><a href="guides.html">Panduan</a></li>
+            <li><a href="docs.html">Dokumentasi</a></li>
+            <li><a href="pricing.html">Harga</a></li>
+            <li><a href="cara-penggunaan.html">Cara Penggunaan</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="#" data-placeholder="contact">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright &copy; 2026 ComicLingo. Hak cipta dilindungi.</span>
+        <span>Dibuat untuk tim penerjemah komik.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

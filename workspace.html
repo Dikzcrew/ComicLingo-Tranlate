@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Workspace ComicLingo untuk mengelola proyek terjemahan dan typesetting komik.">
+  <title>Workspace - ComicLingo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="workspace">
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="ComicLingo beranda">
+        <span class="brand-mark" aria-hidden="true">CL</span>
+        <span>ComicLingo</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-main" id="main-nav" aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html#fitur">Fitur</a></li>
+          <li><a href="pricing.html" data-nav="pricing.html">Harga</a></li>
+          <li><a href="guides.html" data-nav="guides.html">Panduan</a></li>
+          <li><a href="docs.html" data-nav="docs.html">Dokumentasi</a></li>
+          <li><a href="workspace.html" data-nav="workspace.html" class="active">Workspace</a></li>
+          <li><a href="cara-penggunaan.html" data-nav="cara-penggunaan.html">Cara Penggunaan</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-ghost btn-small" id="logout-btn">Logout</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="workspace-header">
+      <div class="container">
+        <div class="workspace-top">
+          <div>
+            <span class="section-label">Dashboard</span>
+            <h1>Workspace</h1>
+            <p class="workspace-user">Masuk sebagai <span id="workspace-user-email">pengguna@contoh.com</span></p>
+          </div>
+          <div class="workspace-actions">
+            <button type="button" class="btn btn-secondary" data-toast="Fitur dalam pengembangan">Impor Chapter</button>
+            <button type="button" class="btn btn-primary" data-toast="Fitur dalam pengembangan">Buat Proyek Baru</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="workspace-toolbar">
+          <div>
+            <h2>Proyek Anda</h2>
+            <p class="muted" style="margin:0.35rem 0 0; font-size:0.86rem;">Kelola chapter yang sedang diterjemahkan dan disiapkan untuk ekspor.</p>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-thumb"><span>Halaman 01</span></div>
+            <div>
+              <span class="status-badge status-draft">Draft</span>
+            </div>
+            <h3 class="project-name">One Piece - Chapter 1101</h3>
+            <p class="project-meta">Terakhir diedit: 23 Apr 2026, 09.14<br>12 halaman · Bahasa target: Indonesia</p>
+            <a class="btn btn-secondary btn-small" href="editor.html">Buka Editor</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb"><span>Halaman 01</span></div>
+            <div>
+              <span class="status-badge status-ready">Siap diekspor</span>
+            </div>
+            <h3 class="project-name">Blue Lock - Chapter 205</h3>
+            <p class="project-meta">Terakhir diedit: 22 Apr 2026, 20.41<br>18 halaman · Bahasa target: Indonesia</p>
+            <a class="btn btn-secondary btn-small" href="editor.html">Buka Editor</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb"><span>Halaman 01</span></div>
+            <div>
+              <span class="status-badge status-draft">Draft</span>
+            </div>
+            <h3 class="project-name">Solo Leveling: Ragnarok - Chapter 08</h3>
+            <p class="project-meta">Terakhir diedit: 21 Apr 2026, 16.05<br>9 halaman · Bahasa target: Indonesia</p>
+            <a class="btn btn-secondary btn-small" href="editor.html">Buka Editor</a>
+          </article>
+        </div>
+
+        <div class="empty-state" aria-label="Status proyek kosong">
+          Belum ada proyek lain. Mulai dengan mengimpor chapter.
+        </div>
+
+        <div class="quick-links" aria-label="Tautan cepat">
+          <a href="cara-penggunaan.html">Cara Penggunaan</a>
+          <a href="pricing.html">Lihat Harga</a>
+          <a href="guides.html">Panduan</a>
+          <a href="docs.html">Dokumentasi</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ComicLingo beranda">
+            <span class="brand-mark" aria-hidden="true">CL</span>
+            <span>ComicLingo</span>
+          </a>
+          <p>Editor berbasis browser untuk menerjemahkan, membersihkan, dan typeset komik dengan alur kerja yang rapi.</p>
+        </div>
+        <nav aria-label="Navigasi footer">
+          <ul class="footer-links">
+            <li><a href="index.html#fitur">Fitur</a></li>
+            <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+            <li><a href="guides.html">Panduan</a></li>
+            <li><a href="docs.html">Dokumentasi</a></li>
+            <li><a href="pricing.html">Harga</a></li>
+            <li><a href="cara-penggunaan.html">Cara Penggunaan</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="#" data-placeholder="contact">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright &copy; 2026 ComicLingo. Hak cipta dilindungi.</span>
+        <span>Dibuat untuk tim penerjemah komik.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

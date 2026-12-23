@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dokumentasi ComicLingo: alur kerja scanlation, format file, inspektur studio, API cloud, dan pintasan keyboard.">
+  <title>Dokumentasi — ComicLingo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="ComicLingo beranda">
+        <span class="brand-mark" aria-hidden="true">CL</span>
+        <span>ComicLingo</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-main" id="main-nav" aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html#fitur">Fitur</a></li>
+          <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+          <li><a href="guides.html" data-nav="guides.html">Panduan</a></li>
+          <li><a href="docs.html" data-nav="docs.html">Dokumentasi</a></li>
+          <li><a href="pricing.html" data-nav="pricing.html">Harga</a></li>
+          <li><a href="cara-penggunaan.html" data-nav="cara-penggunaan.html">Cara Penggunaan</a></li>
+          <li><a href="index.html#ulasan">Ulasan</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="nav-login" href="login.html" data-nav="login.html">Masuk</a>
+          <a class="btn btn-primary btn-small" href="login.html">Coba Gratis</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">Dokumentasi</span>
+        <h1>Ikhtisar &amp; Format</h1>
+        <p class="lead">Referensi singkat untuk alur kerja scanlation, format file yang didukung, inspektur studio, dan pintasan di ComicLingo.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="doc-block">
+          <span class="section-label">Alur Kerja</span>
+          <h2>Alur Kerja Scanlation</h2>
+          <p>Enam tahap utama untuk memproses chapter dari raw sampai siap diekspor.</p>
+          <ol class="workflow-list">
+            <li>
+              <span class="wf-num">01</span>
+              <strong>Impor Chapter</strong>
+              <span>Buka folder, arsip komik, PDF, atau gambar ke dalam proyek kerja.</span>
+            </li>
+            <li>
+              <span class="wf-num">02</span>
+              <strong>Deteksi Balon</strong>
+              <span>Gunakan BubbleScan dan TextScan untuk menemukan area teks di halaman.</span>
+            </li>
+            <li>
+              <span class="wf-num">03</span>
+              <strong>Terjemahkan Halaman</strong>
+              <span>Terjemahkan lewat API cloud: Gemini, OpenAI, OpenRouter, OpenCode Go, DeepL.</span>
+            </li>
+            <li>
+              <span class="wf-num">04</span>
+              <strong>Inpainting &amp; Pembersihan</strong>
+              <span>Bersihkan teks asli dengan Alat Penyembuh sambil menjaga detail gambar.</span>
+            </li>
+            <li>
+              <span class="wf-num">05</span>
+              <strong>Typeset &amp; Gaya</strong>
+              <span>Atur font, ukuran, warna, outline, dan posisi dialog di kanvas.</span>
+            </li>
+            <li>
+              <span class="wf-num">06</span>
+              <strong>Review &amp; Ekspor</strong>
+              <span>Periksa hasil di Studio QA, lalu simpan proyek atau ekspor chapter.</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="doc-block">
+          <span class="section-label">Format</span>
+          <h2>Format Didukung</h2>
+          <p>ComicLingo mendukung format proyek, arsip chapter, dan gambar umum untuk alur kerja scanlation.</p>
+          <div class="table-wrap" style="margin-top:1rem;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Kategori</th>
+                  <th>Ekstensi</th>
+                  <th>Kemampuan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Proyek ComicLingo</td>
+                  <td>.clingo</td>
+                  <td>Simpan dan buka kembali proyek dengan layer, teks, dan pengaturan yang dapat diedit.</td>
+                </tr>
+                <tr>
+                  <td>Folder chapter</td>
+                  <td>Folder chapter</td>
+                  <td>Impor kumpulan gambar berurutan dari satu folder sebagai chapter.</td>
+                </tr>
+                <tr>
+                  <td>Arsip komik</td>
+                  <td>.cbz .cbr .zip .rar</td>
+                  <td>Buka arsip chapter secara langsung tanpa proses bongkar manual.</td>
+                </tr>
+                <tr>
+                  <td>Dokumen</td>
+                  <td>.pdf</td>
+                  <td>Impor halaman PDF untuk diterjemahkan dan ditata ulang.</td>
+                </tr>
+                <tr>
+                  <td>Gambar</td>
+                  <td>.png .jpg .jpeg .webp</td>
+                  <td>Impor halaman gambar satuan atau batch untuk diedit di kanvas.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="doc-block">
+          <span class="section-label">Inspektur Studio</span>
+          <h2>Panel Inspektur Studio</h2>
+          <p>Empat tab utama untuk mengontrol properti visual dan pembersihan di halaman kerja.</p>
+          <div class="info-grid">
+            <div class="info-card">
+              <h3>Properti &amp; Tipografi</h3>
+              <p>Atur font, ukuran, jarak baris, warna, stroke, bayangan, dan perataan teks dialog.</p>
+            </div>
+            <div class="info-card">
+              <h3>Lapisan &amp; Dimensi</h3>
+              <p>Kelola urutan layer, posisi objek, ukuran balon, rotasi, dan transformasi elemen.</p>
+            </div>
+            <div class="info-card">
+              <h3>Penyembuh &amp; Inpainting</h3>
+              <p>Kontrol Alat Penyembuh untuk menghapus teks asli dan merapikan area gambar di balik balon.</p>
+            </div>
+            <div class="info-card">
+              <h3>Gambar &amp; Stiker</h3>
+              <p>Tambahkan overlay gambar, stiker, atau aset pendukung lain ke dalam halaman chapter.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="doc-block">
+          <span class="section-label">Terjemahan</span>
+          <h2>Mesin Terjemahan &amp; QA</h2>
+          <p>ComicLingo menggunakan API cloud untuk proses terjemahan agar hasil cepat dan mudah diatur per proyek.</p>
+          <div class="table-wrap" style="margin-top:1rem;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Jenis</th>
+                  <th>Penyedia</th>
+                  <th>Catatan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>API Cloud</td>
+                  <td>Gemini, OpenAI, OpenRouter, OpenCode Go, DeepL</td>
+                  <td>Terjemahan cepat langsung dari browser dengan kunci API sendiri, tanpa GPU.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="doc-block">
+          <span class="section-label">Pintasan</span>
+          <h2>Kontrol &amp; Pintasan</h2>
+          <p>Pintasan keyboard untuk mempercepat proses edit, navigasi, dan review.</p>
+          <div class="table-wrap" style="margin-top:1rem;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pintasan</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">O</span></td><td>Buka proyek atau chapter</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">S</span></td><td>Simpan proyek</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">E</span></td><td>Ekspor halaman atau chapter</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">R</span></td><td>Jalankan ulang deteksi/terjemahan halaman</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">N</span></td><td>Buat proyek baru</td></tr>
+                <tr><td><span class="kbd">S</span></td><td>Pilih alat seleksi</td></tr>
+                <tr><td><span class="kbd">T</span></td><td>Pilih alat teks</td></tr>
+                <tr><td><span class="kbd">M</span></td><td>Pindahkan kanvas/objek</td></tr>
+                <tr><td><span class="kbd">B</span></td><td>Buat atau edit balon</td></tr>
+                <tr><td><span class="kbd">P</span></td><td>Pilih alat pena/vektor</td></tr>
+                <tr><td><span class="kbd">J</span></td><td>Alat seleksi area</td></tr>
+                <tr><td><span class="kbd">X</span></td><td>Tukar warna depan/belakang</td></tr>
+                <tr><td><span class="kbd">C</span></td><td>Alat crop/potong</td></tr>
+                <tr><td><span class="kbd">E</span></td><td>Alat Penyembuh (eraser/heal)</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">Z</span></td><td>Urungkan aksi</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">Shift</span> + <span class="kbd">Z</span></td><td>Ulangi aksi</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">0</span></td><td>Sesuaikan tampilan ke layar</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">1</span></td><td>Zoom 100%</td></tr>
+                <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">2</span></td><td>Zoom ke area pilihan</td></tr>
+                <tr><td><span class="kbd">PgUp</span> / <span class="kbd">PgDn</span></td><td>Pindah halaman sebelumnya/berikutnya</td></tr>
+                <tr><td><span class="kbd">V</span></td><td>Tampilkan/sembunyikan layer dialog</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="doc-block">
+          <span class="section-label">Proyek</span>
+          <h2>Menyimpan vs Mengekspor</h2>
+          <p>Pahami perbedaan file kerja dan file distribusi agar progres tim tetap aman.</p>
+          <div class="info-grid">
+            <div class="info-card">
+              <h3>Simpan Proyek .clingo</h3>
+              <p><strong>Dapat Diedit.</strong> Menyimpan layer, posisi balon, teks terjemahan, dan pengaturan styling sehingga bisa dilanjutkan kapan saja.</p>
+            </div>
+            <div class="info-card">
+              <h3>Ekspor Halaman</h3>
+              <p><strong>Distribusi.</strong> Menghasilkan file gambar atau chapter final yang siap dibagikan, tanpa data edit internal.</p>
+            </div>
+            <div class="info-card">
+              <h3>Tips Auto Save</h3>
+              <p>Aktifkan penyimpanan otomatis setiap 10 menit untuk mengurangi risiko kehilangan progres saat mengerjakan chapter panjang.</p>
+            </div>
+            <div class="info-card">
+              <h3>Praktik aman</h3>
+              <p>Simpan .clingo sebagai sumber utama, lalu ekspor hanya saat chapter sudah melewati pengecekan di Studio QA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ComicLingo beranda">
+            <span class="brand-mark" aria-hidden="true">CL</span>
+            <span>ComicLingo</span>
+          </a>
+          <p>Editor berbasis browser untuk menerjemahkan, membersihkan, dan typeset komik dengan alur kerja yang rapi.</p>
+        </div>
+        <nav aria-label="Navigasi footer">
+          <ul class="footer-links">
+            <li><a href="index.html#fitur">Fitur</a></li>
+            <li><a href="index.html#cara-kerja">Cara Kerja</a></li>
+            <li><a href="guides.html">Panduan</a></li>
+            <li><a href="docs.html">Dokumentasi</a></li>
+            <li><a href="pricing.html">Harga</a></li>
+            <li><a href="cara-penggunaan.html">Cara Penggunaan</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="#" data-placeholder="contact">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright &copy; 2026 ComicLingo. Hak cipta dilindungi.</span>
+        <span>Dibuat untuk tim penerjemah komik.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
